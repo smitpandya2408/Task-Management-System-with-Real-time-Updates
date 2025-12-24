@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+#root {
+  @apply min-h-screen flex flex-col bg-gray-50;
+}
+
+/* Custom utility classes */
+.container {
+  @apply px-4 sm:px-6 lg:px-8 mx-auto w-full;
+}
+
+/* Animation for page transitions */
+.page-enter {
+  @apply opacity-0;
+}
+
+.page-enter-active {
+  @apply opacity-100 transition-opacity duration-300;
+}
+
+.page-exit {
+  @apply opacity-100;
+}
+
+.page-exit-active {
+  @apply opacity-0 transition-opacity duration-300;
+}
